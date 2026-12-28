@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — RedLens</title>
+  <style>
+    :root {
+      --bg: #09090b;
+      --surface: #141418;
+      --surface-alt: #1c1c22;
+      --border: #2a2a33;
+      --text: #f4f4f5;
+      --muted: #a1a1aa;
+      --accent: #ff0000;
+      --green: #22c55e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 32px 16px 64px;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 28px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .badge {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 18px;
+      color: #fff;
+      letter-spacing: -0.5px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.65rem;
+      line-height: 1.2;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-top: 2px;
+    }
+    .lang-switch {
+      display: inline-flex;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px;
+      gap: 4px;
+    }
+    .lang-btn {
+      background: transparent;
+      border: none;
+      color: var(--muted);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      color: #fff;
+    }
+    .highlight-box {
+      background: var(--surface);
+      border: 1px solid rgba(34, 197, 94, 0.4);
+      border-radius: 16px;
+      padding: 18px 20px;
+      margin-bottom: 28px;
+    }
+    .highlight-box strong {
+      color: var(--green);
+      display: block;
+      margin-bottom: 6px;
+      font-size: 0.98rem;
+    }
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px 24px;
+      margin-bottom: 18px;
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.15rem;
+      color: #fff;
+    }
+    p {
+      margin: 0 0 12px;
+      color: #d4d4d8;
+    }
+    p:last-child { margin-bottom: 0; }
+    ul {
+      margin: 8px 0 12px;
+      padding-left: 20px;
+      color: #d4d4d8;
+    }
+    li { margin-bottom: 8px; }
+    a {
+      color: #ff6b6b;
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    code {
+      background: var(--surface-alt);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.88em;
+      color: #fff;
+    }
+    footer {
+      margin-top: 32px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="badge">RL</div>
+        <div>
+          <h1>RedLens — Privacy Policy</h1>
+          <div class="subtitle">Package: <code>devanica.redlens</code> &middot; Effective: December 28, 2026</div>
+        </div>
+      </div>
+      <div class="lang-switch" role="tablist" aria-label="Language">
+        <button class="lang-btn active" id="btn-en" onclick="setLang('en')" type="button">English</button>
+        <button class="lang-btn" id="btn-sr" onclick="setLang('sr')" type="button">Srpski</button>
+      </div>
+    </header>
+
+    <!-- ENGLISH VERSION -->
+    <main id="content-en">
+      <div class="highlight-box">
+        <strong>Key Privacy Summary</strong>
+        All camera captures, gallery photos, and facial feature detection in RedLens are processed <strong>100% locally on your device</strong>. RedLens does not upload, store, or share your photos or facial data on any external server. The app uses <strong>Google AdMob</strong> solely to display banner advertisements.
+      </div>
+
+      <section>
+        <h2>1. Introduction</h2>
+        <p>This Privacy Policy explains how <strong>RedLens</strong> (package name <code>devanica.redlens</code>) handles information when you use our Android camera and photo-beautification application. By using RedLens, you agree to the practices described in this policy.</p>
+      </section>
+
+      <section>
+        <h2>2. Photos &amp; Facial Data (Face Detection)</h2>
+        <p>RedLens provides an automated studio beautify filter for portraits. To align enhancements accurately (such as skin tone balancing, subtle nose-tip lift, lip contour equalization, and eyelash/eyebrow/pupil definition), the app uses <strong>Google ML Kit Face Detection</strong> to detect temporary facial contours and landmarks.</p>
+        <ul>
+          <li><strong>On-Device Only:</strong> All facial landmark detection and image processing occur strictly in volatile memory (RAM) on your Android device.</li>
+          <li><strong>No Biometric Storage or Identification:</strong> RedLens does not create biometric templates, does not identify individuals, and does not persist facial landmark coordinates after a photo is processed.</li>
+          <li><strong>Zero Server Uploads:</strong> Your photos and facial data are never transmitted to our servers or to any third party.</li>
+          <li><strong>User-Controlled Saving:</strong> Processed photos are saved to your device gallery (<code>Pictures/RedLens</code>) only when you explicitly tap the <em>Save</em> button.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>3. Device Permissions</h2>
+        <ul>
+          <li><strong>Camera (<code>CAMERA</code>):</strong> Used strictly while you actively use the viewfinder to take photos inside RedLens. The camera is never accessed in the background.</li>
+          <li><strong>Photo Selection (Android Photo Picker):</strong> When you choose an existing photo from your gallery, RedLens uses the privacy-preserving Android Photo Picker (<code>PickVisualMedia</code>). The app only receives temporary access to the specific image you select and does not request broad storage read permissions.</li>
+          <li><strong>Legacy Storage Write (<code>WRITE_EXTERNAL_STORAGE</code>, Android 9 and below only):</strong> Requested solely on older Android versions (API 24&ndash;28) to save your edited photo to the gallery when you tap Save. On Android 10 and newer, photos are saved via Android MediaStore without storage permissions.</li>
+          <li><strong>Internet, Network State &amp; Advertising ID (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>AD_ID</code>):</strong> Used solely by Google AdMob to load and display banner advertisements.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>4. Advertising &amp; Third-Party Services</h2>
+        <p>RedLens displays banner advertisements using <strong>Google AdMob</strong> (Google Mobile Ads SDK). We do not operate user accounts or custom analytics servers, and we do not collect personal information directly. However, Google AdMob may automatically collect and process certain device and usage signals to deliver, personalize, and measure ads, including:</p>
+        <ul>
+          <li>Google Advertising ID (AAID) and device/app identifiers</li>
+          <li>IP address and coarse/approximate location derived from IP</li>
+          <li>Device diagnostics, crash logs, and ad interaction events (impressions and clicks)</li>
+        </ul>
+        <p>You can manage ad personalization or reset/delete your Advertising ID at any time in your Android device settings under <strong>Settings &gt; Google &gt; Ads</strong>.</p>
+        <p>For more information on how Google handles data, please review:</p>
+        <ul>
+          <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+          <li><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">How Google Uses Information from Apps &amp; Ads</a></li>
+          <li><a href="https://developers.google.com/ml-kit/terms" target="_blank" rel="noopener noreferrer">Google ML Kit Terms of Service</a></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>5. Data Retention &amp; Deletion</h2>
+        <p>RedLens does not maintain user accounts, cloud databases, or backend servers. Temporary camera capture files created in the app cache are deleted immediately after loading. Any filtered photos you choose to save remain solely on your device in your gallery and can be deleted by you at any time using your gallery app. Uninstalling RedLens removes all local app data.</p>
+      </section>
+
+      <section>
+        <h2>6. Children&rsquo;s Privacy</h2>
+        <p>RedLens is not directed to children under the age of 13 (or the equivalent minimum age of digital consent in your jurisdiction). We do not knowingly collect personal information from children. If you believe a child has provided personal data in connection with the app, please contact us so we can assist promptly.</p>
+      </section>
+
+      <section>
+        <h2>7. Changes to This Privacy Policy</h2>
+        <p>We may update this Privacy Policy from time to time to reflect app updates or legal/Play Store policy requirements. Any changes will be posted on this page with an updated effective date.</p>
+      </section>
+
+      <section>
+        <h2>8. Contact Us</h2>
+        <p>If you have any questions or requests regarding this Privacy Policy or how RedLens handles privacy, please contact the developer at:</p>
+        <p><strong>Email:</strong> <a href="mailto:developer.anica@gmail.com">developer.anica@gmail.com</a></p>
+      </section>
+    </main>
+
+    <!-- SERBIAN VERSION -->
+    <main id="content-sr" class="hidden" lang="sr">
+      <div class="highlight-box">
+        <strong>Sažetak privatnosti</strong>
+        Sve fotografije snimljene kamerom ili izabrane iz galerije, kao i detekcija crta lica u aplikaciji RedLens, obrađuju se <strong>100% lokalno na tvom uređaju</strong>. RedLens ne šalje, ne čuva i ne deli fotografije niti podatke o licu ni na jednom eksternom serveru. Aplikacija koristi <strong>Google AdMob</strong> isključivo za prikaz baner oglasa.
+      </div>
+
+      <section>
+        <h2>1. Uvod</h2>
+        <p>Ova Politika privatnosti objašnjava kako aplikacija <strong>RedLens</strong> (ID paketa <code>devanica.redlens</code>) postupa sa podacima prilikom korišćenja kamere i beautify filtera. Korišćenjem aplikacije RedLens prihvataš uslove opisane u ovom dokumentu.</p>
+      </section>
+
+      <section>
+        <h2>2. Fotografije i podaci o licu (Detekcija lica)</h2>
+        <p>RedLens automatski primenjuje studijski beautify filter na portrete. Da bi obrada bila precizna (ujednačavanje tena, blago podignut vrh nosa, ujednačavanje usana i definicija trepavica, zenica i obrva), aplikacija koristi <strong>Google ML Kit Face Detection</strong> za privremeno prepoznavanje kontura lica.</p>
+        <ul>
+          <li><strong>Isključivo na uređaju:</strong> Kompletna detekcija kontura lica i obrada slike obavljaju se isključivo u radnoj memoriji (RAM) tvog Android uređaja.</li>
+          <li><strong>Bez čuvanja biometrijskih podataka:</strong> RedLens ne kreira biometrijske profile, ne identifikuje osobe i ne skladišti koordinate lica nakon završetka obrade.</li>
+          <li><strong>Bez slanja na servere:</strong> Tvoje fotografije i podaci o licu nikada ne napuštaju telefon niti se dele sa trećim stranama.</li>
+          <li><strong>Čuvanje po tvojoj želji:</strong> Obrađena fotografija se čuva u galeriji uređaja (<code>Pictures/RedLens</code>) samo kada pritisneš dugme <em>Sačuvaj</em>.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>3. Dozvole na uređaju</h2>
+        <ul>
+          <li><strong>Kamera (<code>CAMERA</code>):</strong> Koristi se isključivo dok je ekran kamere aktivan za snimanje fotografije. Kamera se nikada ne pokreće u pozadini.</li>
+          <li><strong>Izbor fotografije (Android Photo Picker):</strong> Za odabir slike iz galerije koristi se sistemski Android Photo Picker (<code>PickVisualMedia</code>), koji aplikaciji daje privremeni pristup samo jednoj izabranoj fotografiji, bez traženja pristupa celoj memoriji uređaja.</li>
+          <li><strong>Čuvanje na starijim uređajima (<code>WRITE_EXTERNAL_STORAGE</code>, samo Android 9 i stariji):</strong> Traži se isključivo na starijim Android verzijama (API 24&ndash;28) radi snimanja obrađene fotografije u galeriju. Na Androidu 10 i novijim verzijama slike se čuvaju putem MediaStore API-ja bez dozvole za skladište.</li>
+          <li><strong>Internet, stanje mreže i Advertising ID (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>AD_ID</code>):</strong> Koriste se isključivo za rad Google AdMob servisa radi učitavanja i prikaza baner reklama.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>4. Reklame i servisi trećih strana</h2>
+        <p>RedLens prikazuje baner oglase putem servisa <strong>Google AdMob</strong> (Google Mobile Ads SDK). Aplikacija nema korisničke naloge niti sopstvene servere za praćenje, ali Google AdMob može automatski prikupljati određene tehničke podatke radi prikaza i merenja oglasa, uključujući:</p>
+        <ul>
+          <li>Google Advertising ID (AAID) i identifikatore uređaja/aplikacije</li>
+          <li>IP adresu i okvirnu lokaciju izvedenu iz IP adrese</li>
+          <li>Dijagnostiku uređaja i interakcije sa oglasima (prikazi i klikovi)</li>
+        </ul>
+        <p>Personalizaciju oglasa možeš isključiti ili resetovati Advertising ID u bilo kom trenutku u podešavanjima telefona: <strong>Podešavanja &gt; Google &gt; Oglasi (Settings &gt; Google &gt; Ads)</strong>.</p>
+        <p>Više informacija o tome kako Google obrađuje podatke:</p>
+        <ul>
+          <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google politika privatnosti</a></li>
+          <li><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Kako Google koristi podatke za oglase</a></li>
+          <li><a href="https://developers.google.com/ml-kit/terms" target="_blank" rel="noopener noreferrer">Google ML Kit uslovi korišćenja</a></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>5. Čuvanje i brisanje podataka</h2>
+        <p>RedLens ne čuva korisničke podatke na serverima. Privremeni fajlovi snimljeni kamerom u kešu aplikacije automatski se brišu odmah nakon učitavanja. Fotografije koje sačuvaš nalaze se isključivo u galeriji tvog telefona i možeš ih obrisati u bilo kom trenutku.</p>
+      </section>
+
+      <section>
+        <h2>6. Privatnost dece</h2>
+        <p>Aplikacija RedLens nije namenjena deci mlađoj od 13 godina i svesno ne prikuplja lične podatke dece.</p>
+      </section>
+
+      <section>
+        <h2>7. Izmene politike privatnosti</h2>
+        <p>Ova Politika privatnosti može biti povremeno ažurirana u skladu sa izmenama aplikacije ili zahtevima Google Play prodavnice. Sve izmene biće objavljene na ovoj stranici sa ažuriranim datumom stupanja na snagu.</p>
+      </section>
+
+      <section>
+        <h2>8. Kontakt</h2>
+        <p>Za sva pitanja u vezi sa privatnošću možeš kontaktirati autora aplikacije putem imejla:</p>
+        <p><strong>Email:</strong> <a href="mailto:developer.anica@gmail.com">developer.anica@gmail.com</a></p>
+      </section>
+    </main>
+
+    <footer>
+      &copy; 2026 RedLens &middot; All rights reserved.
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.getElementById('content-en').classList.toggle('hidden', lang !== 'en');
+      document.getElementById('content-sr').classList.toggle('hidden', lang !== 'sr');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-sr').classList.toggle('active', lang === 'sr');
+      document.documentElement.lang = lang;
+    }
+  </script>
+</body>
+</html>
